@@ -3,6 +3,6 @@
 Gat ekki sett inn Tiles möppuna útaf fjölda skráa.
 
 
-Myndband: https://youtu.be/Q9pmC7bLU34
+[Myndband](https://youtu.be/Q9pmC7bLU34)
 
-Leikur: https://chodlexd.itch.io/leikjaforritun-verkefni-4
+[Leikur](https://chodlexd.itch.io/leikjaforritun-verkefni-4)
