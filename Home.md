@@ -5,4 +5,4 @@ Gat ekki sett inn Tiles möppuna útaf fjölda skráa.
 
 Myndband: 
 
-Leikur: 
+Leikur: https://chodlexd.itch.io/leikjaforritun-verkefni-4
